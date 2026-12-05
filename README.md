@@ -1,4 +1,7 @@
 # The World in One Page — 4 December 2026
+[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Tiannuryadins/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Tiannuryadins/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
 make.fun bounty entry: **news-image-20261204** ($100 pool, 50 places,
 1st $20). A single 1024×1024 world-news poster for Friday 4 December 2026.
